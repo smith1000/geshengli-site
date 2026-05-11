@@ -1,11 +1,11 @@
 # GeShengLi Static Site
 
-This folder is the Cloudflare Pages publish directory for `geshengli.com`.
+This repository is the Cloudflare Pages source for `geshengli.com`.
 
 ## Local preview
 
 ```bash
-python3 -m http.server 4180 --bind 127.0.0.1 --directory site
+python3 -m http.server 4180 --bind 127.0.0.1
 ```
 
 Open:
@@ -21,8 +21,10 @@ Recommended settings:
 ```text
 Framework preset: None
 Build command: Leave empty
-Build output directory: site
+Build output directory: /
 ```
+
+If the Cloudflare UI requires a non-empty output directory, use `.`.
 
 Production URLs to use in Chrome Web Store:
 
