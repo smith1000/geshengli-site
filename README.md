@@ -1,4 +1,4 @@
-# GeShengLi Static Site
+# Geshengli Static Site
 
 This repository is the Cloudflare Pages source for `geshengli.com`.
 

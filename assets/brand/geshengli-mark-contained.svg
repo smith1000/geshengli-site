@@ -1,0 +1,9 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Geshengli app icon</title>
+  <desc id="desc">Rounded square app icon containing the Geshengli Signature G mark.</desc>
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="#F7FAFC"/>
+  <rect x="32" y="32" width="448" height="448" rx="112" stroke="#E5EAF0" stroke-width="8"/>
+  <path d="M349.2 158.4C315.6 115.2 254.8 96 199.6 112.4C120.4 136 75.2 218 98.8 296.8C122 375.2 204.8 420 283.6 396C342.8 378 384.8 326 389.2 265.2H259.6" stroke="#17212B" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M348.8 265.2C343.2 304.8 314 339.6 272.8 352C218.4 368.4 160.4 337.6 144 283.2C127.2 228.4 158.4 171.2 212.8 154.4C250.4 143.2 290.4 154.8 316 181.6" stroke="#29B6A8" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="366" cy="192" r="22" fill="#2F80ED"/>
+</svg>
